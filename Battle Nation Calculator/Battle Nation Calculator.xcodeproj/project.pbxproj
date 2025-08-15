@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		CB55D5822E3AFFEA0094FE9C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB55D56C2E3AFFEA0094FE9C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CB55D5732E3AFFEA0094FE9C;
+			remoteInfo = "Battle Nation Calculator";
+		};
+		CB55D58C2E3AFFEA0094FE9C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB55D56C2E3AFFEA0094FE9C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CB55D5732E3AFFEA0094FE9C;
+			remoteInfo = "Battle Nation Calculator";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CB55D5742E3AFFEA0094FE9C /* Battle Nation Calculator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Battle Nation Calculator.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB55D5812E3AFFEA0094FE9C /* Battle Nation CalculatorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Battle Nation CalculatorTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB55D58B2E3AFFEA0094FE9C /* Battle Nation CalculatorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Battle Nation CalculatorUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CB55D5762E3AFFEA0094FE9C /* Battle Nation Calculator */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Battle Nation Calculator";
+			sourceTree = "<group>";
+		};
+		CB55D5842E3AFFEA0094FE9C /* Battle Nation CalculatorTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Battle Nation CalculatorTests";
+			sourceTree = "<group>";
+		};
+		CB55D58E2E3AFFEA0094FE9C /* Battle Nation CalculatorUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Battle Nation CalculatorUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CB55D5712E3AFFEA0094FE9C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB55D57E2E3AFFEA0094FE9C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB55D5882E3AFFEA0094FE9C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CB55D56B2E3AFFEA0094FE9C = {
+			isa = PBXGroup;
+			children = (
+				CB55D5762E3AFFEA0094FE9C /* Battle Nation Calculator */,
+				CB55D5842E3AFFEA0094FE9C /* Battle Nation CalculatorTests */,
+				CB55D58E2E3AFFEA0094FE9C /* Battle Nation CalculatorUITests */,
+				CB55D5752E3AFFEA0094FE9C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CB55D5752E3AFFEA0094FE9C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CB55D5742E3AFFEA0094FE9C /* Battle Nation Calculator.app */,
+				CB55D5812E3AFFEA0094FE9C /* Battle Nation CalculatorTests.xctest */,
+				CB55D58B2E3AFFEA0094FE9C /* Battle Nation CalculatorUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CB55D5732E3AFFEA0094FE9C /* Battle Nation Calculator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB55D5952E3AFFEB0094FE9C /* Build configuration list for PBXNativeTarget "Battle Nation Calculator" */;
+			buildPhases = (
+				CB55D5702E3AFFEA0094FE9C /* Sources */,
+				CB55D5712E3AFFEA0094FE9C /* Frameworks */,
+				CB55D5722E3AFFEA0094FE9C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CB55D5762E3AFFEA0094FE9C /* Battle Nation Calculator */,
+			);
+			name = "Battle Nation Calculator";
+			packageProductDependencies = (
+			);
+			productName = "Battle Nation Calculator";
+			productReference = CB55D5742E3AFFEA0094FE9C /* Battle Nation Calculator.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CB55D5802E3AFFEA0094FE9C /* Battle Nation CalculatorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB55D5982E3AFFEB0094FE9C /* Build configuration list for PBXNativeTarget "Battle Nation CalculatorTests" */;
+			buildPhases = (
+				CB55D57D2E3AFFEA0094FE9C /* Sources */,
+				CB55D57E2E3AFFEA0094FE9C /* Frameworks */,
+				CB55D57F2E3AFFEA0094FE9C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CB55D5832E3AFFEA0094FE9C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CB55D5842E3AFFEA0094FE9C /* Battle Nation CalculatorTests */,
+			);
+			name = "Battle Nation CalculatorTests";
+			packageProductDependencies = (
+			);
+			productName = "Battle Nation CalculatorTests";
+			productReference = CB55D5812E3AFFEA0094FE9C /* Battle Nation CalculatorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CB55D58A2E3AFFEA0094FE9C /* Battle Nation CalculatorUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB55D59B2E3AFFEB0094FE9C /* Build configuration list for PBXNativeTarget "Battle Nation CalculatorUITests" */;
+			buildPhases = (
+				CB55D5872E3AFFEA0094FE9C /* Sources */,
+				CB55D5882E3AFFEA0094FE9C /* Frameworks */,
+				CB55D5892E3AFFEA0094FE9C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CB55D58D2E3AFFEA0094FE9C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CB55D58E2E3AFFEA0094FE9C /* Battle Nation CalculatorUITests */,
+			);
+			name = "Battle Nation CalculatorUITests";
+			packageProductDependencies = (
+			);
+			productName = "Battle Nation CalculatorUITests";
+			productReference = CB55D58B2E3AFFEA0094FE9C /* Battle Nation CalculatorUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CB55D56C2E3AFFEA0094FE9C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					CB55D5732E3AFFEA0094FE9C = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					CB55D5802E3AFFEA0094FE9C = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = CB55D5732E3AFFEA0094FE9C;
+					};
+					CB55D58A2E3AFFEA0094FE9C = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = CB55D5732E3AFFEA0094FE9C;
+					};
+				};
+			};
+			buildConfigurationList = CB55D56F2E3AFFEA0094FE9C /* Build configuration list for PBXProject "Battle Nation Calculator" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CB55D56B2E3AFFEA0094FE9C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CB55D5752E3AFFEA0094FE9C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CB55D5732E3AFFEA0094FE9C /* Battle Nation Calculator */,
+				CB55D5802E3AFFEA0094FE9C /* Battle Nation CalculatorTests */,
+				CB55D58A2E3AFFEA0094FE9C /* Battle Nation CalculatorUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CB55D5722E3AFFEA0094FE9C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB55D57F2E3AFFEA0094FE9C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB55D5892E3AFFEA0094FE9C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CB55D5702E3AFFEA0094FE9C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB55D57D2E3AFFEA0094FE9C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB55D5872E3AFFEA0094FE9C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CB55D5832E3AFFEA0094FE9C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CB55D5732E3AFFEA0094FE9C /* Battle Nation Calculator */;
+			targetProxy = CB55D5822E3AFFEA0094FE9C /* PBXContainerItemProxy */;
+		};
+		CB55D58D2E3AFFEA0094FE9C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CB55D5732E3AFFEA0094FE9C /* Battle Nation Calculator */;
+			targetProxy = CB55D58C2E3AFFEA0094FE9C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CB55D5932E3AFFEB0094FE9C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CB55D5942E3AFFEB0094FE9C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CB55D5962E3AFFEB0094FE9C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Me.Battle-Nation-Calculator";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CB55D5972E3AFFEB0094FE9C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Me.Battle-Nation-Calculator";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CB55D5992E3AFFEB0094FE9C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Me.Battle-Nation-CalculatorTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Battle Nation Calculator.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Battle Nation Calculator";
+			};
+			name = Debug;
+		};
+		CB55D59A2E3AFFEB0094FE9C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Me.Battle-Nation-CalculatorTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Battle Nation Calculator.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Battle Nation Calculator";
+			};
+			name = Release;
+		};
+		CB55D59C2E3AFFEB0094FE9C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Me.Battle-Nation-CalculatorUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Battle Nation Calculator";
+			};
+			name = Debug;
+		};
+		CB55D59D2E3AFFEB0094FE9C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Me.Battle-Nation-CalculatorUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Battle Nation Calculator";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CB55D56F2E3AFFEA0094FE9C /* Build configuration list for PBXProject "Battle Nation Calculator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB55D5932E3AFFEB0094FE9C /* Debug */,
+				CB55D5942E3AFFEB0094FE9C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CB55D5952E3AFFEB0094FE9C /* Build configuration list for PBXNativeTarget "Battle Nation Calculator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB55D5962E3AFFEB0094FE9C /* Debug */,
+				CB55D5972E3AFFEB0094FE9C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CB55D5982E3AFFEB0094FE9C /* Build configuration list for PBXNativeTarget "Battle Nation CalculatorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB55D5992E3AFFEB0094FE9C /* Debug */,
+				CB55D59A2E3AFFEB0094FE9C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CB55D59B2E3AFFEB0094FE9C /* Build configuration list for PBXNativeTarget "Battle Nation CalculatorUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB55D59C2E3AFFEB0094FE9C /* Debug */,
+				CB55D59D2E3AFFEB0094FE9C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CB55D56C2E3AFFEA0094FE9C /* Project object */;
+}
